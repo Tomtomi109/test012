@@ -1,0 +1,9 @@
+# ninja log v5
+0	59	1796579076776941714	CMakeFiles/v5.dir/v5.cpp.o	d33f16b8709cfb53
+59	88	1796579076805941712	/workspaces/test012/app/build/intermediates/cxx/Debug/hdy15c6c/obj/arm64-v8a/libv5.so	8aa75cfa58a5aaa
+0	3	0	clean	43c467364e2bb683
+1	40	1796579876835880275	CMakeFiles/v5.dir/v5.cpp.o	d33f16b8709cfb53
+41	76	1796579876870880272	/workspaces/test012/app/build/intermediates/cxx/Debug/hdy15c6c/obj/arm64-v8a/libv5.so	8aa75cfa58a5aaa
+0	2	0	clean	43c467364e2bb683
+0	41	1796581006993793486	CMakeFiles/v5.dir/v5.cpp.o	d33f16b8709cfb53
+42	81	1796581007032793483	/workspaces/test012/app/build/intermediates/cxx/Debug/hdy15c6c/obj/arm64-v8a/libv5.so	8aa75cfa58a5aaa

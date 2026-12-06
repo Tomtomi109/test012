@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/workspaces/test012/app/.cxx/Debug/hdy15c6c/x86",
+  "command": "/home/codespace/Android/Sdk/ndk/25.2.9519653/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=i686-none-linux-android19 --sysroot=/home/codespace/Android/Sdk/ndk/25.2.9519653/toolchains/llvm/prebuilt/linux-x86_64/sysroot -Dv5_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -mstackrealign -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles/v5.dir/v5.cpp.o -c /workspaces/test012/app/src/main/cpp/v5.cpp",
+  "file": "/workspaces/test012/app/src/main/cpp/v5.cpp"
+}
+]

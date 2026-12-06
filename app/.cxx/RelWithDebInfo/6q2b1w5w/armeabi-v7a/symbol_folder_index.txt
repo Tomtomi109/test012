@@ -1,0 +1,1 @@
+/workspaces/test012/app/build/intermediates/cxx/RelWithDebInfo/6q2b1w5w/obj/armeabi-v7a

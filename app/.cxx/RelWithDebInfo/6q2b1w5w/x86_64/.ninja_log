@@ -1,0 +1,5 @@
+# ninja log v5
+1	32	1796579702055893697	CMakeFiles/v5.dir/v5.cpp.o	4ae085847768bd83
+32	62	1796579702085893695	/workspaces/test012/app/build/intermediates/cxx/RelWithDebInfo/6q2b1w5w/obj/x86_64/libv5.so	9e5396c2bff321ea
+0	3	0	clean	43c467364e2bb683
+0	2	0	clean	43c467364e2bb683

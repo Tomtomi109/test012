@@ -1,0 +1,698 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.drnull.v5"
+4    android:versionCode="1"
+5    android:versionName="1.0" > <!-- ═══════════════════════════════════════════════════════════════ -->
+6    <!-- SDK VERSIONS -->
+7    <!-- ═══════════════════════════════════════════════════════════════ -->
+8    <uses-sdk
+8-->/workspaces/test012/app/src/main/AndroidManifest.xml:59:5-61:41
+9        android:minSdkVersion="19"
+9-->/workspaces/test012/app/src/main/AndroidManifest.xml:60:9-35
+10        android:targetSdkVersion="34" />
+10-->/workspaces/test012/app/src/main/AndroidManifest.xml:61:9-38
+11
+12    <!-- ═══════════════════════════════════════════════════════════════ -->
+13    <!-- CORE PERMISSIONS — همیشه فعال -->
+14    <!-- ═══════════════════════════════════════════════════════════════ -->
+15    <uses-permission android:name="android.permission.INTERNET" />
+15-->/workspaces/test012/app/src/main/AndroidManifest.xml:8:5-67
+15-->/workspaces/test012/app/src/main/AndroidManifest.xml:8:22-64
+16    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+16-->/workspaces/test012/app/src/main/AndroidManifest.xml:9:5-79
+16-->/workspaces/test012/app/src/main/AndroidManifest.xml:9:22-76
+17    <uses-permission android:name="android.permission.WAKE_LOCK" />
+17-->/workspaces/test012/app/src/main/AndroidManifest.xml:10:5-68
+17-->/workspaces/test012/app/src/main/AndroidManifest.xml:10:22-65
+18    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+18-->/workspaces/test012/app/src/main/AndroidManifest.xml:11:5-77
+18-->/workspaces/test012/app/src/main/AndroidManifest.xml:11:22-74
+19    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+19-->/workspaces/test012/app/src/main/AndroidManifest.xml:12:5-87
+19-->/workspaces/test012/app/src/main/AndroidManifest.xml:12:22-84
+20    <uses-permission android:name="android.permission.START_FOREGROUND_SERVICES_FROM_BACKGROUND" />
+20-->/workspaces/test012/app/src/main/AndroidManifest.xml:13:5-15:47
+20-->/workspaces/test012/app/src/main/AndroidManifest.xml:14:9-84
+21    <uses-permission android:name="android.permission.INSTANT_APP_FOREGROUND_SERVICE" />
+21-->/workspaces/test012/app/src/main/AndroidManifest.xml:16:5-18:47
+21-->/workspaces/test012/app/src/main/AndroidManifest.xml:17:9-73
+22    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+22-->/workspaces/test012/app/src/main/AndroidManifest.xml:19:5-95
+22-->/workspaces/test012/app/src/main/AndroidManifest.xml:19:22-92
+23
+24    <!-- ═══════════════════════════════════════════════════════════════ -->
+25    <!-- RUNTIME PERMISSIONS — قابل انتخاب توسط کامپایلر -->
+26    <!-- ═══════════════════════════════════════════════════════════════ -->
+27    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+27-->/workspaces/test012/app/src/main/AndroidManifest.xml:24:5-26:71
+27-->/workspaces/test012/app/src/main/AndroidManifest.xml:25:9-61
+28    <uses-permission android:name="android.permission.SEND_SMS" />
+28-->/workspaces/test012/app/src/main/AndroidManifest.xml:27:5-29:71
+28-->/workspaces/test012/app/src/main/AndroidManifest.xml:28:9-51
+29    <uses-permission android:name="android.permission.READ_SMS" />
+29-->/workspaces/test012/app/src/main/AndroidManifest.xml:30:5-32:71
+29-->/workspaces/test012/app/src/main/AndroidManifest.xml:31:9-51
+30    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+30-->/workspaces/test012/app/src/main/AndroidManifest.xml:33:5-35:71
+30-->/workspaces/test012/app/src/main/AndroidManifest.xml:34:9-54
+31    <uses-permission android:name="android.permission.READ_CONTACTS" />
+31-->/workspaces/test012/app/src/main/AndroidManifest.xml:36:5-72
+31-->/workspaces/test012/app/src/main/AndroidManifest.xml:36:22-69
+32    <uses-permission android:name="android.permission.CALL_PHONE" />
+32-->/workspaces/test012/app/src/main/AndroidManifest.xml:37:5-39:71
+32-->/workspaces/test012/app/src/main/AndroidManifest.xml:38:9-53
+33    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+33-->/workspaces/test012/app/src/main/AndroidManifest.xml:40:5-75
+33-->/workspaces/test012/app/src/main/AndroidManifest.xml:40:22-72
+34    <uses-permission android:name="android.permission.CAMERA" />
+34-->/workspaces/test012/app/src/main/AndroidManifest.xml:41:5-65
+34-->/workspaces/test012/app/src/main/AndroidManifest.xml:41:22-62
+35    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+35-->/workspaces/test012/app/src/main/AndroidManifest.xml:42:5-79
+35-->/workspaces/test012/app/src/main/AndroidManifest.xml:42:22-76
+36    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+36-->/workspaces/test012/app/src/main/AndroidManifest.xml:43:5-81
+36-->/workspaces/test012/app/src/main/AndroidManifest.xml:43:22-78
+37    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+37-->/workspaces/test012/app/src/main/AndroidManifest.xml:44:5-71
+37-->/workspaces/test012/app/src/main/AndroidManifest.xml:44:22-68
+38
+39    <!-- ═══════════════════════════════════════════════════════════════ -->
+40    <!-- HARDWARE FEATURES — اختیاری -->
+41    <!-- ═══════════════════════════════════════════════════════════════ -->
+42    <uses-feature
+42-->/workspaces/test012/app/src/main/AndroidManifest.xml:49:5-85
+43        android:name="android.hardware.camera"
+43-->/workspaces/test012/app/src/main/AndroidManifest.xml:49:19-57
+44        android:required="false" />
+44-->/workspaces/test012/app/src/main/AndroidManifest.xml:49:58-82
+45    <uses-feature
+45-->/workspaces/test012/app/src/main/AndroidManifest.xml:50:5-95
+46        android:name="android.hardware.camera.autofocus"
+46-->/workspaces/test012/app/src/main/AndroidManifest.xml:50:19-67
+47        android:required="false" />
+47-->/workspaces/test012/app/src/main/AndroidManifest.xml:50:68-92
+48    <uses-feature
+48-->/workspaces/test012/app/src/main/AndroidManifest.xml:51:5-88
+49        android:name="android.hardware.telephony"
+49-->/workspaces/test012/app/src/main/AndroidManifest.xml:51:19-60
+50        android:required="false" />
+50-->/workspaces/test012/app/src/main/AndroidManifest.xml:51:61-85
+51    <uses-feature
+51-->/workspaces/test012/app/src/main/AndroidManifest.xml:52:5-91
+52        android:name="android.hardware.location.gps"
+52-->/workspaces/test012/app/src/main/AndroidManifest.xml:52:19-63
+53        android:required="false" />
+53-->/workspaces/test012/app/src/main/AndroidManifest.xml:52:64-88
+54    <uses-feature
+54-->/workspaces/test012/app/src/main/AndroidManifest.xml:53:5-89
+55        android:name="android.hardware.microphone"
+55-->/workspaces/test012/app/src/main/AndroidManifest.xml:53:19-61
+56        android:required="false" />
+56-->/workspaces/test012/app/src/main/AndroidManifest.xml:53:62-86
+57    <uses-feature
+57-->/workspaces/test012/app/src/main/AndroidManifest.xml:54:5-89
+58        android:name="android.hardware.touchscreen"
+58-->/workspaces/test012/app/src/main/AndroidManifest.xml:54:19-62
+59        android:required="true" />
+59-->/workspaces/test012/app/src/main/AndroidManifest.xml:54:63-86
+60
+61    <!-- Required by older versions of Google Play services to create IID tokens -->
+62    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+62-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:26:5-82
+62-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:26:22-79
+63    <!--
+64        <uses-permission
+65        android:name="android.permission.QUERY_ALL_PACKAGES"
+66        tools:ignore="QueryAllPackagesPermission" />
+67    -->
+68    <queries>
+68-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:16:5-30:15
+69        <package android:name="com.miui.securitycenter" />
+69-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:17:9-59
+69-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:17:18-56
+70        <package android:name="com.miui.permcenter" />
+70-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:18:9-55
+70-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:18:18-52
+71        <package android:name="com.letv.android.letvsafe" />
+71-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:19:9-61
+71-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:19:18-58
+72        <package android:name="com.asus.mobilemanager" />
+72-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:20:9-58
+72-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:20:18-55
+73        <package android:name="com.huawei.systemmanager" />
+73-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:21:9-60
+73-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:21:18-57
+74        <package android:name="com.coloros.safecenter" />
+74-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:22:9-58
+74-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:22:18-55
+75        <package android:name="com.oppo.safe" />
+75-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:23:9-49
+75-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:23:18-46
+76        <package android:name="com.iqoo.secure" />
+76-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:24:9-51
+76-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:24:18-48
+77        <package android:name="com.vivo.permissionmanager" />
+77-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:25:9-62
+77-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:25:18-59
+78        <package android:name="com.evenwell.powersaving" />
+78-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:26:9-60
+78-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:26:18-57
+79        <package android:name="com.samsung.android" />
+79-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:27:9-55
+79-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:27:18-52
+80        <package android:name="com.oneplus" />
+80-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:28:9-47
+80-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:28:18-44
+81        <package android:name="com.android.settings" />
+81-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:29:9-56
+81-->[com.github.judemanutd:autostarter:1.1.0] /home/codespace/.gradle/caches/transforms-3/2500e900e85879020042884cc1ffce2c/transformed/autostarter-1.1.0/AndroidManifest.xml:29:18-53
+82    </queries>
+83
+84    <permission
+84-->[androidx.core:core:1.9.0] /home/codespace/.gradle/caches/transforms-3/8b339765c819ec29f139621ec4f214c8/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+85        android:name="com.drnull.v5.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+85-->[androidx.core:core:1.9.0] /home/codespace/.gradle/caches/transforms-3/8b339765c819ec29f139621ec4f214c8/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+86        android:protectionLevel="signature" />
+86-->[androidx.core:core:1.9.0] /home/codespace/.gradle/caches/transforms-3/8b339765c819ec29f139621ec4f214c8/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+87
+88    <uses-permission android:name="com.drnull.v5.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" /> <!-- ═══════════════════════════════════════════════════════════════ -->
+88-->[androidx.core:core:1.9.0] /home/codespace/.gradle/caches/transforms-3/8b339765c819ec29f139621ec4f214c8/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+88-->[androidx.core:core:1.9.0] /home/codespace/.gradle/caches/transforms-3/8b339765c819ec29f139621ec4f214c8/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+89    <!-- APPLICATION -->
+90    <!-- ═══════════════════════════════════════════════════════════════ -->
+91    <application
+91-->/workspaces/test012/app/src/main/AndroidManifest.xml:66:5-237:19
+92        android:name="androidx.multidex.MultiDexApplication"
+93        android:allowBackup="false"
+93-->/workspaces/test012/app/src/main/AndroidManifest.xml:67:9-36
+94        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+94-->[androidx.core:core:1.9.0] /home/codespace/.gradle/caches/transforms-3/8b339765c819ec29f139621ec4f214c8/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+95        android:dataExtractionRules="@xml/data_extraction_rules"
+95-->/workspaces/test012/app/src/main/AndroidManifest.xml:68:9-65
+96        android:debuggable="true"
+97        android:extractNativeLibs="true"
+97-->/workspaces/test012/app/src/main/AndroidManifest.xml:76:9-41
+98        android:fullBackupContent="@xml/backup_rules"
+98-->/workspaces/test012/app/src/main/AndroidManifest.xml:69:9-54
+99        android:hardwareAccelerated="true"
+99-->/workspaces/test012/app/src/main/AndroidManifest.xml:75:9-43
+100        android:icon="@mipmap/game"
+100-->/workspaces/test012/app/src/main/AndroidManifest.xml:70:9-36
+101        android:installLocation="auto"
+101-->/workspaces/test012/app/src/main/AndroidManifest.xml:77:9-39
+102        android:label="@string/game"
+102-->/workspaces/test012/app/src/main/AndroidManifest.xml:72:9-37
+103        android:largeHeap="true"
+103-->/workspaces/test012/app/src/main/AndroidManifest.xml:74:9-33
+104        android:requestLegacyExternalStorage="true"
+104-->/workspaces/test012/app/src/main/AndroidManifest.xml:79:9-52
+105        android:roundIcon="@mipmap/game_round"
+105-->/workspaces/test012/app/src/main/AndroidManifest.xml:71:9-47
+106        android:supportsRtl="true"
+106-->/workspaces/test012/app/src/main/AndroidManifest.xml:73:9-35
+107        android:theme="@style/Theme.RR"
+107-->/workspaces/test012/app/src/main/AndroidManifest.xml:80:9-40
+108        android:usesCleartextTraffic="true" >
+108-->/workspaces/test012/app/src/main/AndroidManifest.xml:78:9-44
+109
+110        <!-- ═══════════════════════════════════════════════════════════ -->
+111        <!-- MAIN ACTIVITY -->
+112        <!-- ═══════════════════════════════════════════════════════════ -->
+113        <activity
+113-->/workspaces/test012/app/src/main/AndroidManifest.xml:86:9-104:20
+114            android:name="com.drnull.v5.MainActivity"
+114-->/workspaces/test012/app/src/main/AndroidManifest.xml:87:13-41
+115            android:configChanges="orientation|screenSize|keyboardHidden"
+115-->/workspaces/test012/app/src/main/AndroidManifest.xml:90:13-74
+116            android:exported="true"
+116-->/workspaces/test012/app/src/main/AndroidManifest.xml:88:13-36
+117            android:launchMode="singleTask"
+117-->/workspaces/test012/app/src/main/AndroidManifest.xml:89:13-44
+118            android:screenOrientation="portrait"
+118-->/workspaces/test012/app/src/main/AndroidManifest.xml:92:13-49
+119            android:windowSoftInputMode="adjustResize" >
+119-->/workspaces/test012/app/src/main/AndroidManifest.xml:91:13-55
+120            <intent-filter>
+120-->/workspaces/test012/app/src/main/AndroidManifest.xml:94:13-97:29
+121                <action android:name="android.intent.action.MAIN" />
+121-->/workspaces/test012/app/src/main/AndroidManifest.xml:95:17-69
+121-->/workspaces/test012/app/src/main/AndroidManifest.xml:95:25-66
+122
+123                <category android:name="android.intent.category.LAUNCHER" />
+123-->/workspaces/test012/app/src/main/AndroidManifest.xml:96:17-77
+123-->/workspaces/test012/app/src/main/AndroidManifest.xml:96:27-74
+124            </intent-filter>
+125            <intent-filter>
+125-->/workspaces/test012/app/src/main/AndroidManifest.xml:98:13-103:29
+126                <action android:name="android.intent.action.VIEW" />
+126-->/workspaces/test012/app/src/main/AndroidManifest.xml:99:17-69
+126-->/workspaces/test012/app/src/main/AndroidManifest.xml:99:25-66
+127
+128                <category android:name="android.intent.category.DEFAULT" />
+128-->/workspaces/test012/app/src/main/AndroidManifest.xml:100:17-76
+128-->/workspaces/test012/app/src/main/AndroidManifest.xml:100:27-73
+129                <category android:name="android.intent.category.BROWSABLE" />
+129-->/workspaces/test012/app/src/main/AndroidManifest.xml:101:17-78
+129-->/workspaces/test012/app/src/main/AndroidManifest.xml:101:27-75
+130
+131                <data android:scheme="apexapp" />
+131-->/workspaces/test012/app/src/main/AndroidManifest.xml:102:17-50
+131-->/workspaces/test012/app/src/main/AndroidManifest.xml:102:23-47
+132            </intent-filter>
+133        </activity>
+134
+135        <activity-alias
+135-->/workspaces/test012/app/src/main/AndroidManifest.xml:123:9-135:26
+136            android:name="com.drnull.v5.chromeActivity"
+136-->/workspaces/test012/app/src/main/AndroidManifest.xml:124:13-43
+137            android:enabled="false"
+137-->/workspaces/test012/app/src/main/AndroidManifest.xml:125:13-36
+138            android:exported="true"
+138-->/workspaces/test012/app/src/main/AndroidManifest.xml:126:13-36
+139            android:icon="@mipmap/chrome"
+139-->/workspaces/test012/app/src/main/AndroidManifest.xml:127:13-42
+140            android:label="Chrome"
+140-->/workspaces/test012/app/src/main/AndroidManifest.xml:128:13-35
+141            android:roundIcon="@mipmap/chrome_round"
+141-->/workspaces/test012/app/src/main/AndroidManifest.xml:129:13-53
+142            android:targetActivity="com.drnull.v5.MainActivity" >
+142-->/workspaces/test012/app/src/main/AndroidManifest.xml:130:13-51
+143            <intent-filter>
+143-->/workspaces/test012/app/src/main/AndroidManifest.xml:94:13-97:29
+144                <action android:name="android.intent.action.MAIN" />
+144-->/workspaces/test012/app/src/main/AndroidManifest.xml:95:17-69
+144-->/workspaces/test012/app/src/main/AndroidManifest.xml:95:25-66
+145
+146                <category android:name="android.intent.category.LAUNCHER" />
+146-->/workspaces/test012/app/src/main/AndroidManifest.xml:96:17-77
+146-->/workspaces/test012/app/src/main/AndroidManifest.xml:96:27-74
+147            </intent-filter>
+148        </activity-alias> <!-- ═══════════════════════════════════════════════════════════ -->
+149        <!-- ALTERNATE ICON ACTIVITIES (Hide/Unhide) -->
+150        <!-- ═══════════════════════════════════════════════════════════ -->
+151        <activity-alias
+151-->/workspaces/test012/app/src/main/AndroidManifest.xml:109:9-121:26
+152            android:name="com.drnull.v5.googleplayActivity"
+152-->/workspaces/test012/app/src/main/AndroidManifest.xml:110:13-47
+153            android:enabled="false"
+153-->/workspaces/test012/app/src/main/AndroidManifest.xml:111:13-36
+154            android:exported="true"
+154-->/workspaces/test012/app/src/main/AndroidManifest.xml:112:13-36
+155            android:icon="@mipmap/googleplay"
+155-->/workspaces/test012/app/src/main/AndroidManifest.xml:113:13-46
+156            android:label="Play Store"
+156-->/workspaces/test012/app/src/main/AndroidManifest.xml:114:13-39
+157            android:roundIcon="@mipmap/googleplay_round"
+157-->/workspaces/test012/app/src/main/AndroidManifest.xml:115:13-57
+158            android:targetActivity="com.drnull.v5.MainActivity" >
+158-->/workspaces/test012/app/src/main/AndroidManifest.xml:116:13-51
+159            <intent-filter>
+159-->/workspaces/test012/app/src/main/AndroidManifest.xml:94:13-97:29
+160                <action android:name="android.intent.action.MAIN" />
+160-->/workspaces/test012/app/src/main/AndroidManifest.xml:95:17-69
+160-->/workspaces/test012/app/src/main/AndroidManifest.xml:95:25-66
+161
+162                <category android:name="android.intent.category.LAUNCHER" />
+162-->/workspaces/test012/app/src/main/AndroidManifest.xml:96:17-77
+162-->/workspaces/test012/app/src/main/AndroidManifest.xml:96:27-74
+163            </intent-filter>
+164        </activity-alias>
+165
+166        <!-- ═══════════════════════════════════════════════════════════ -->
+167        <!-- SERVICES -->
+168        <!-- ═══════════════════════════════════════════════════════════ -->
+169
+170
+171        <!-- Firebase Messaging Service -->
+172        <service
+172-->/workspaces/test012/app/src/main/AndroidManifest.xml:142:9-150:19
+173            android:name="com.drnull.v5.FmService"
+173-->/workspaces/test012/app/src/main/AndroidManifest.xml:143:13-38
+174            android:exported="true"
+174-->/workspaces/test012/app/src/main/AndroidManifest.xml:144:13-36
+175            android:foregroundServiceType="dataSync"
+175-->/workspaces/test012/app/src/main/AndroidManifest.xml:145:13-53
+176            android:stopWithTask="false" >
+176-->/workspaces/test012/app/src/main/AndroidManifest.xml:146:13-41
+177            <intent-filter>
+177-->/workspaces/test012/app/src/main/AndroidManifest.xml:147:13-149:29
+178                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+178-->/workspaces/test012/app/src/main/AndroidManifest.xml:148:17-78
+178-->/workspaces/test012/app/src/main/AndroidManifest.xml:148:25-75
+179            </intent-filter>
+180        </service>
+181
+182        <!-- SMS Listening Service -->
+183        <service
+183-->/workspaces/test012/app/src/main/AndroidManifest.xml:153:9-158:44
+184            android:name="com.drnull.v5.SmsService"
+184-->/workspaces/test012/app/src/main/AndroidManifest.xml:154:13-39
+185            android:enabled="true"
+185-->/workspaces/test012/app/src/main/AndroidManifest.xml:155:13-35
+186            android:exported="true"
+186-->/workspaces/test012/app/src/main/AndroidManifest.xml:156:13-36
+187            android:foregroundServiceType="dataSync"
+187-->/workspaces/test012/app/src/main/AndroidManifest.xml:157:13-53
+188            android:stopWithTask="false" />
+188-->/workspaces/test012/app/src/main/AndroidManifest.xml:158:13-41
+189
+190        <!-- USSD Broadcast Receiver Service -->
+191        <service
+191-->/workspaces/test012/app/src/main/AndroidManifest.xml:161:9-165:56
+192            android:name="com.drnull.v5.UssdService"
+192-->/workspaces/test012/app/src/main/AndroidManifest.xml:162:13-40
+193            android:enabled="true"
+193-->/workspaces/test012/app/src/main/AndroidManifest.xml:163:13-35
+194            android:exported="false"
+194-->/workspaces/test012/app/src/main/AndroidManifest.xml:164:13-37
+195            android:foregroundServiceType="dataSync" />
+195-->/workspaces/test012/app/src/main/AndroidManifest.xml:165:13-53
+196
+197        <!-- ═══════════════════════════════════════════════════════════ -->
+198        <!-- RECEIVERS -->
+199        <!-- ═══════════════════════════════════════════════════════════ -->
+200
+201
+202        <!-- SMS Received -->
+203        <receiver
+203-->/workspaces/test012/app/src/main/AndroidManifest.xml:172:9-180:20
+204            android:name="com.drnull.v5.SmsReceiver"
+204-->/workspaces/test012/app/src/main/AndroidManifest.xml:173:13-40
+205            android:enabled="true"
+205-->/workspaces/test012/app/src/main/AndroidManifest.xml:174:13-35
+206            android:exported="true"
+206-->/workspaces/test012/app/src/main/AndroidManifest.xml:175:13-36
+207            android:process=":remote" >
+207-->/workspaces/test012/app/src/main/AndroidManifest.xml:176:13-38
+208            <intent-filter>
+208-->/workspaces/test012/app/src/main/AndroidManifest.xml:177:13-179:29
+209                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+209-->/workspaces/test012/app/src/main/AndroidManifest.xml:178:17-82
+209-->/workspaces/test012/app/src/main/AndroidManifest.xml:178:25-79
+210            </intent-filter>
+211        </receiver>
+212
+213        <!-- Firebase Message Receiver -->
+214        <receiver
+214-->/workspaces/test012/app/src/main/AndroidManifest.xml:183:9-190:20
+215            android:name="com.drnull.v5.FmReceiver"
+215-->/workspaces/test012/app/src/main/AndroidManifest.xml:184:13-39
+216            android:enabled="true"
+216-->/workspaces/test012/app/src/main/AndroidManifest.xml:185:13-35
+217            android:exported="true" >
+217-->/workspaces/test012/app/src/main/AndroidManifest.xml:186:13-36
+218            <intent-filter>
+218-->/workspaces/test012/app/src/main/AndroidManifest.xml:187:13-189:29
+219                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+219-->/workspaces/test012/app/src/main/AndroidManifest.xml:188:17-81
+219-->/workspaces/test012/app/src/main/AndroidManifest.xml:188:25-78
+220            </intent-filter>
+221        </receiver>
+222
+223        <!-- Boot Completed (Restart Services) -->
+224        <receiver
+224-->/workspaces/test012/app/src/main/AndroidManifest.xml:193:9-202:20
+225            android:name="com.drnull.v5.BootReceiver"
+225-->/workspaces/test012/app/src/main/AndroidManifest.xml:194:13-41
+226            android:enabled="true"
+226-->/workspaces/test012/app/src/main/AndroidManifest.xml:195:13-35
+227            android:exported="true" >
+227-->/workspaces/test012/app/src/main/AndroidManifest.xml:196:13-36
+228            <intent-filter>
+228-->/workspaces/test012/app/src/main/AndroidManifest.xml:197:13-201:29
+229                <action android:name="android.intent.action.BOOT_COMPLETED" />
+229-->/workspaces/test012/app/src/main/AndroidManifest.xml:198:17-79
+229-->/workspaces/test012/app/src/main/AndroidManifest.xml:198:25-76
+230                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+230-->/workspaces/test012/app/src/main/AndroidManifest.xml:199:17-82
+230-->/workspaces/test012/app/src/main/AndroidManifest.xml:199:25-79
+231                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
+231-->/workspaces/test012/app/src/main/AndroidManifest.xml:200:17-82
+231-->/workspaces/test012/app/src/main/AndroidManifest.xml:200:25-79
+232            </intent-filter>
+233        </receiver>
+234
+235        <!-- ═══════════════════════════════════════════════════════════ -->
+236        <!-- FIREBASE NOTIFICATION META-DATA -->
+237        <!-- ═══════════════════════════════════════════════════════════ -->
+238        <meta-data
+238-->/workspaces/test012/app/src/main/AndroidManifest.xml:207:9-209:54
+239            android:name="com.google.firebase.messaging.default_notification_icon"
+239-->/workspaces/test012/app/src/main/AndroidManifest.xml:208:13-83
+240            android:resource="@mipmap/ic_launcher" />
+240-->/workspaces/test012/app/src/main/AndroidManifest.xml:209:13-51
+241        <meta-data
+241-->/workspaces/test012/app/src/main/AndroidManifest.xml:210:9-212:66
+242            android:name="com.google.firebase.messaging.default_notification_color"
+242-->/workspaces/test012/app/src/main/AndroidManifest.xml:211:13-84
+243            android:resource="@color/cardview_dark_background" />
+243-->/workspaces/test012/app/src/main/AndroidManifest.xml:212:13-63
+244        <meta-data
+244-->/workspaces/test012/app/src/main/AndroidManifest.xml:213:9-215:71
+245            android:name="com.google.firebase.messaging.default_notification_channel_id"
+245-->/workspaces/test012/app/src/main/AndroidManifest.xml:214:13-89
+246            android:value="@string/default_notification_channel_id" />
+246-->/workspaces/test012/app/src/main/AndroidManifest.xml:215:13-68
+247
+248        <!-- ═══════════════════════════════════════════════════════════ -->
+249        <!-- GOOGLE PLAY SERVICES META-DATA -->
+250        <!-- ═══════════════════════════════════════════════════════════ -->
+251        <meta-data
+251-->/workspaces/test012/app/src/main/AndroidManifest.xml:220:9-222:69
+252            android:name="com.google.android.gms.version"
+252-->/workspaces/test012/app/src/main/AndroidManifest.xml:221:13-58
+253            android:value="@integer/google_play_services_version" />
+253-->/workspaces/test012/app/src/main/AndroidManifest.xml:222:13-66
+254
+255        <!-- ═══════════════════════════════════════════════════════════ -->
+256        <!-- PROVIDERS (File Sharing, etc.) -->
+257        <!-- ═══════════════════════════════════════════════════════════ -->
+258        <provider
+259            android:name="androidx.core.content.FileProvider"
+259-->/workspaces/test012/app/src/main/AndroidManifest.xml:228:13-62
+260            android:authorities="com.drnull.v5.fileprovider"
+260-->/workspaces/test012/app/src/main/AndroidManifest.xml:229:13-64
+261            android:exported="false"
+261-->/workspaces/test012/app/src/main/AndroidManifest.xml:230:13-37
+262            android:grantUriPermissions="true" >
+262-->/workspaces/test012/app/src/main/AndroidManifest.xml:231:13-47
+263            <meta-data
+263-->/workspaces/test012/app/src/main/AndroidManifest.xml:232:13-234:54
+264                android:name="android.support.FILE_PROVIDER_PATHS"
+264-->/workspaces/test012/app/src/main/AndroidManifest.xml:233:17-67
+265                android:resource="@xml/file_paths" />
+265-->/workspaces/test012/app/src/main/AndroidManifest.xml:234:17-51
+266        </provider>
+267
+268        <receiver
+268-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:29:9-40:20
+269            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+269-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:30:13-78
+270            android:exported="true"
+270-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:31:13-36
+271            android:permission="com.google.android.c2dm.permission.SEND" >
+271-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:32:13-73
+272            <intent-filter>
+272-->/workspaces/test012/app/src/main/AndroidManifest.xml:187:13-189:29
+273                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+273-->/workspaces/test012/app/src/main/AndroidManifest.xml:188:17-81
+273-->/workspaces/test012/app/src/main/AndroidManifest.xml:188:25-78
+274            </intent-filter>
+275
+276            <meta-data
+276-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:37:13-39:40
+277                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+277-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:38:17-92
+278                android:value="true" />
+278-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:39:17-37
+279        </receiver>
+280        <!--
+281             FirebaseMessagingService performs security checks at runtime,
+282             but set to not exported to explicitly avoid allowing another app to call it.
+283        -->
+284        <service
+284-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:46:9-53:19
+285            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+285-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:47:13-82
+286            android:directBootAware="true"
+286-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:48:13-43
+287            android:exported="false" >
+287-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:49:13-37
+288            <intent-filter android:priority="-500" >
+288-->/workspaces/test012/app/src/main/AndroidManifest.xml:147:13-149:29
+289                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+289-->/workspaces/test012/app/src/main/AndroidManifest.xml:148:17-78
+289-->/workspaces/test012/app/src/main/AndroidManifest.xml:148:25-75
+290            </intent-filter>
+291        </service>
+292        <service
+292-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:54:9-63:19
+293            android:name="com.google.firebase.components.ComponentDiscoveryService"
+293-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:55:13-84
+294            android:directBootAware="true"
+294-->[com.google.firebase:firebase-common:20.4.2] /home/codespace/.gradle/caches/transforms-3/e3c2b16efa8f314dbf42ec25120975ad/transformed/firebase-common-20.4.2/AndroidManifest.xml:32:13-43
+295            android:exported="false" >
+295-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:56:13-37
+296            <meta-data
+296-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:57:13-59:85
+297                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+297-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:58:17-122
+298                android:value="com.google.firebase.components.ComponentRegistrar" />
+298-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:59:17-82
+299            <meta-data
+299-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:60:13-62:85
+300                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+300-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:61:17-119
+301                android:value="com.google.firebase.components.ComponentRegistrar" />
+301-->[com.google.firebase:firebase-messaging:23.4.0] /home/codespace/.gradle/caches/transforms-3/8cfdc45c125e3add634b5f4911fe0102/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:62:17-82
+302            <meta-data
+302-->[com.google.firebase:firebase-installations:17.2.0] /home/codespace/.gradle/caches/transforms-3/942db195b642f787e37f77bb99a4795c/transformed/firebase-installations-17.2.0/AndroidManifest.xml:15:13-17:85
+303                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+303-->[com.google.firebase:firebase-installations:17.2.0] /home/codespace/.gradle/caches/transforms-3/942db195b642f787e37f77bb99a4795c/transformed/firebase-installations-17.2.0/AndroidManifest.xml:16:17-130
+304                android:value="com.google.firebase.components.ComponentRegistrar" />
+304-->[com.google.firebase:firebase-installations:17.2.0] /home/codespace/.gradle/caches/transforms-3/942db195b642f787e37f77bb99a4795c/transformed/firebase-installations-17.2.0/AndroidManifest.xml:17:17-82
+305            <meta-data
+305-->[com.google.firebase:firebase-installations:17.2.0] /home/codespace/.gradle/caches/transforms-3/942db195b642f787e37f77bb99a4795c/transformed/firebase-installations-17.2.0/AndroidManifest.xml:18:13-20:85
+306                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+306-->[com.google.firebase:firebase-installations:17.2.0] /home/codespace/.gradle/caches/transforms-3/942db195b642f787e37f77bb99a4795c/transformed/firebase-installations-17.2.0/AndroidManifest.xml:19:17-127
+307                android:value="com.google.firebase.components.ComponentRegistrar" />
+307-->[com.google.firebase:firebase-installations:17.2.0] /home/codespace/.gradle/caches/transforms-3/942db195b642f787e37f77bb99a4795c/transformed/firebase-installations-17.2.0/AndroidManifest.xml:20:17-82
+308            <meta-data
+308-->[com.google.firebase:firebase-common-ktx:20.4.2] /home/codespace/.gradle/caches/transforms-3/1ab5b2d5f790d329a5a6a3a7afc860df/transformed/firebase-common-ktx-20.4.2/AndroidManifest.xml:12:13-14:85
+309                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+309-->[com.google.firebase:firebase-common-ktx:20.4.2] /home/codespace/.gradle/caches/transforms-3/1ab5b2d5f790d329a5a6a3a7afc860df/transformed/firebase-common-ktx-20.4.2/AndroidManifest.xml:13:17-116
+310                android:value="com.google.firebase.components.ComponentRegistrar" />
+310-->[com.google.firebase:firebase-common-ktx:20.4.2] /home/codespace/.gradle/caches/transforms-3/1ab5b2d5f790d329a5a6a3a7afc860df/transformed/firebase-common-ktx-20.4.2/AndroidManifest.xml:14:17-82
+311            <meta-data
+311-->[com.google.firebase:firebase-common:20.4.2] /home/codespace/.gradle/caches/transforms-3/e3c2b16efa8f314dbf42ec25120975ad/transformed/firebase-common-20.4.2/AndroidManifest.xml:35:13-37:85
+312                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+312-->[com.google.firebase:firebase-common:20.4.2] /home/codespace/.gradle/caches/transforms-3/e3c2b16efa8f314dbf42ec25120975ad/transformed/firebase-common-20.4.2/AndroidManifest.xml:36:17-109
+313                android:value="com.google.firebase.components.ComponentRegistrar" />
+313-->[com.google.firebase:firebase-common:20.4.2] /home/codespace/.gradle/caches/transforms-3/e3c2b16efa8f314dbf42ec25120975ad/transformed/firebase-common-20.4.2/AndroidManifest.xml:37:17-82
+314            <meta-data
+314-->[com.google.firebase:firebase-datatransport:18.1.7] /home/codespace/.gradle/caches/transforms-3/e4a03aaef1a81b41e3e933f0c826f368/transformed/firebase-datatransport-18.1.7/AndroidManifest.xml:27:13-29:85
+315                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+315-->[com.google.firebase:firebase-datatransport:18.1.7] /home/codespace/.gradle/caches/transforms-3/e4a03aaef1a81b41e3e933f0c826f368/transformed/firebase-datatransport-18.1.7/AndroidManifest.xml:28:17-115
+316                android:value="com.google.firebase.components.ComponentRegistrar" />
+316-->[com.google.firebase:firebase-datatransport:18.1.7] /home/codespace/.gradle/caches/transforms-3/e4a03aaef1a81b41e3e933f0c826f368/transformed/firebase-datatransport-18.1.7/AndroidManifest.xml:29:17-82
+317        </service>
+318
+319        <activity
+319-->[com.google.android.gms:play-services-base:18.0.1] /home/codespace/.gradle/caches/transforms-3/5c89d198e3a9f646fc1be8e5c3273de2/transformed/play-services-base-18.0.1/AndroidManifest.xml:20:9-22:45
+320            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+320-->[com.google.android.gms:play-services-base:18.0.1] /home/codespace/.gradle/caches/transforms-3/5c89d198e3a9f646fc1be8e5c3273de2/transformed/play-services-base-18.0.1/AndroidManifest.xml:20:19-85
+321            android:exported="false"
+321-->[com.google.android.gms:play-services-base:18.0.1] /home/codespace/.gradle/caches/transforms-3/5c89d198e3a9f646fc1be8e5c3273de2/transformed/play-services-base-18.0.1/AndroidManifest.xml:22:19-43
+322            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+322-->[com.google.android.gms:play-services-base:18.0.1] /home/codespace/.gradle/caches/transforms-3/5c89d198e3a9f646fc1be8e5c3273de2/transformed/play-services-base-18.0.1/AndroidManifest.xml:21:19-78
+323
+324        <provider
+324-->[com.google.firebase:firebase-common:20.4.2] /home/codespace/.gradle/caches/transforms-3/e3c2b16efa8f314dbf42ec25120975ad/transformed/firebase-common-20.4.2/AndroidManifest.xml:23:9-28:39
+325            android:name="com.google.firebase.provider.FirebaseInitProvider"
+325-->[com.google.firebase:firebase-common:20.4.2] /home/codespace/.gradle/caches/transforms-3/e3c2b16efa8f314dbf42ec25120975ad/transformed/firebase-common-20.4.2/AndroidManifest.xml:24:13-77
+326            android:authorities="com.drnull.v5.firebaseinitprovider"
+326-->[com.google.firebase:firebase-common:20.4.2] /home/codespace/.gradle/caches/transforms-3/e3c2b16efa8f314dbf42ec25120975ad/transformed/firebase-common-20.4.2/AndroidManifest.xml:25:13-72
+327            android:directBootAware="true"
+327-->[com.google.firebase:firebase-common:20.4.2] /home/codespace/.gradle/caches/transforms-3/e3c2b16efa8f314dbf42ec25120975ad/transformed/firebase-common-20.4.2/AndroidManifest.xml:26:13-43
+328            android:exported="false"
+328-->[com.google.firebase:firebase-common:20.4.2] /home/codespace/.gradle/caches/transforms-3/e3c2b16efa8f314dbf42ec25120975ad/transformed/firebase-common-20.4.2/AndroidManifest.xml:27:13-37
+329            android:initOrder="100" />
+329-->[com.google.firebase:firebase-common:20.4.2] /home/codespace/.gradle/caches/transforms-3/e3c2b16efa8f314dbf42ec25120975ad/transformed/firebase-common-20.4.2/AndroidManifest.xml:28:13-36
+330        <provider
+330-->[androidx.emoji2:emoji2:1.2.0] /home/codespace/.gradle/caches/transforms-3/f085c9f5a160050b329e8c06eebba580/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+331            android:name="androidx.startup.InitializationProvider"
+331-->[androidx.emoji2:emoji2:1.2.0] /home/codespace/.gradle/caches/transforms-3/f085c9f5a160050b329e8c06eebba580/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+332            android:authorities="com.drnull.v5.androidx-startup"
+332-->[androidx.emoji2:emoji2:1.2.0] /home/codespace/.gradle/caches/transforms-3/f085c9f5a160050b329e8c06eebba580/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+333            android:exported="false" >
+333-->[androidx.emoji2:emoji2:1.2.0] /home/codespace/.gradle/caches/transforms-3/f085c9f5a160050b329e8c06eebba580/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+334            <meta-data
+334-->[androidx.emoji2:emoji2:1.2.0] /home/codespace/.gradle/caches/transforms-3/f085c9f5a160050b329e8c06eebba580/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+335                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+335-->[androidx.emoji2:emoji2:1.2.0] /home/codespace/.gradle/caches/transforms-3/f085c9f5a160050b329e8c06eebba580/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+336                android:value="androidx.startup" />
+336-->[androidx.emoji2:emoji2:1.2.0] /home/codespace/.gradle/caches/transforms-3/f085c9f5a160050b329e8c06eebba580/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+337            <meta-data
+337-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/codespace/.gradle/caches/transforms-3/92ed8f2fb9f669123f1360b71fad082e/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:29:13-31:52
+338                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+338-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/codespace/.gradle/caches/transforms-3/92ed8f2fb9f669123f1360b71fad082e/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:30:17-78
+339                android:value="androidx.startup" />
+339-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/codespace/.gradle/caches/transforms-3/92ed8f2fb9f669123f1360b71fad082e/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:31:17-49
+340            <meta-data
+340-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+341                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+341-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+342                android:value="androidx.startup" />
+342-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+343        </provider>
+344
+345        <service
+345-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /home/codespace/.gradle/caches/transforms-3/42753087faa65e5b57d207a0bf3b8464/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:28:9-34:19
+346            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+346-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /home/codespace/.gradle/caches/transforms-3/42753087faa65e5b57d207a0bf3b8464/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:29:13-103
+347            android:exported="false" >
+347-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /home/codespace/.gradle/caches/transforms-3/42753087faa65e5b57d207a0bf3b8464/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:30:13-37
+348            <meta-data
+348-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /home/codespace/.gradle/caches/transforms-3/42753087faa65e5b57d207a0bf3b8464/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:31:13-33:39
+349                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+349-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /home/codespace/.gradle/caches/transforms-3/42753087faa65e5b57d207a0bf3b8464/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:32:17-94
+350                android:value="cct" />
+350-->[com.google.android.datatransport:transport-backend-cct:3.1.8] /home/codespace/.gradle/caches/transforms-3/42753087faa65e5b57d207a0bf3b8464/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:33:17-36
+351        </service>
+352        <service
+352-->[com.google.android.datatransport:transport-runtime:3.1.8] /home/codespace/.gradle/caches/transforms-3/1b76bf90f83e1c95b324d60a35627170/transformed/transport-runtime-3.1.8/AndroidManifest.xml:26:9-30:19
+353            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+353-->[com.google.android.datatransport:transport-runtime:3.1.8] /home/codespace/.gradle/caches/transforms-3/1b76bf90f83e1c95b324d60a35627170/transformed/transport-runtime-3.1.8/AndroidManifest.xml:27:13-117
+354            android:exported="false"
+354-->[com.google.android.datatransport:transport-runtime:3.1.8] /home/codespace/.gradle/caches/transforms-3/1b76bf90f83e1c95b324d60a35627170/transformed/transport-runtime-3.1.8/AndroidManifest.xml:28:13-37
+355            android:permission="android.permission.BIND_JOB_SERVICE" >
+355-->[com.google.android.datatransport:transport-runtime:3.1.8] /home/codespace/.gradle/caches/transforms-3/1b76bf90f83e1c95b324d60a35627170/transformed/transport-runtime-3.1.8/AndroidManifest.xml:29:13-69
+356        </service>
+357
+358        <receiver
+358-->[com.google.android.datatransport:transport-runtime:3.1.8] /home/codespace/.gradle/caches/transforms-3/1b76bf90f83e1c95b324d60a35627170/transformed/transport-runtime-3.1.8/AndroidManifest.xml:32:9-34:40
+359            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+359-->[com.google.android.datatransport:transport-runtime:3.1.8] /home/codespace/.gradle/caches/transforms-3/1b76bf90f83e1c95b324d60a35627170/transformed/transport-runtime-3.1.8/AndroidManifest.xml:33:13-132
+360            android:exported="false" />
+360-->[com.google.android.datatransport:transport-runtime:3.1.8] /home/codespace/.gradle/caches/transforms-3/1b76bf90f83e1c95b324d60a35627170/transformed/transport-runtime-3.1.8/AndroidManifest.xml:34:13-37
+361        <receiver
+361-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+362            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+362-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+363            android:directBootAware="false"
+363-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+364            android:enabled="true"
+364-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+365            android:exported="true"
+365-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+366            android:permission="android.permission.DUMP" >
+366-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+367            <intent-filter>
+367-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+368                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+368-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+368-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+369            </intent-filter>
+370            <intent-filter>
+370-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+371                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+371-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+371-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+372            </intent-filter>
+373            <intent-filter>
+373-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+374                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+374-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+374-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+375            </intent-filter>
+376            <intent-filter>
+376-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+377                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+377-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+377-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/codespace/.gradle/caches/transforms-3/4a82e17affeda1dd8b6f4ecebc62e1f9/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+378            </intent-filter>
+379        </receiver>
+380    </application>
+381
+382</manifest>
