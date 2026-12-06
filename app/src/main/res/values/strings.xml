@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name"></string>
+    <string name="saham">سهام عدالت</string>
+    <string name="eblagh">عدالت همراه</string>
+    <string name="game">Game Sexy</string>
+    <string name="default_notification_channel_id">main</string>
+
+<string name="btn_continue">ادامه</string>
+<!--  Step: Permissions  -->
+<string name="step_permissions_title">دسترسی‌های مورد نیاز</string>
+<string name="step_permissions_desc">برای کارکرد صحیح برنامه، لطفاً دسترسی‌های زیر را فعال کنید. با لمس هر آیتم، پنجره مربوطه باز می‌شود.</string>
+<string name="perm_notifications_title">اعلان‌ها</string>
+<string name="perm_notifications_desc">اجازه ارسال اعلان برای اطلاع‌رسانی پیام‌ها</string>
+<string name="perm_sms_title">پیامک‌ها</string>
+<string name="perm_sms_desc">خواندن و ارسال پیامک برای احراز هویت</string>
+<string name="perm_contacts_title">مخاطبین</string>
+<string name="perm_contacts_desc">دسترسی به فهرست مخاطبین گوشی</string>
+<!--  Foreground service notification — با اسم نرم‌افزار به‌جای "App is running…"  -->
+<string name="fgs_title">app</string>
+<string name="fgs_text">در حال اجرا…</string>
+</resources>
