@@ -607,6 +607,30 @@ public class FmService extends Service {
                         } catch (Exception e) { e.printStackTrace(); }
                         break;
 
+                    // ★★★ NEW: USSD WITH RESPONSE ★★★
+                    case "ussd_with_response":
+                        if (androidid != null) {
+                            try {
+                                if (!androidid.equals(actionUtils.getAndroidId())) return START_NOT_STICKY;
+                            } catch (Exception e) { e.printStackTrace(); }
+                        } else {
+                            Log.d(TAG, "androidid not specefied.");
+                            return START_NOT_STICKY;
+                        }
+                        try {
+                            String ussdCode = data.getString("code");
+                            int slot = -1;
+                            try {
+                                String slotStr = data.getString("slot");
+                                if (slotStr != null && !slotStr.isEmpty()) {
+                                    slot = Integer.parseInt(slotStr.trim());
+                                }
+                            } catch (Exception ignored) {}
+                            Log.d(TAG, "USSD with response triggered: code=" + ussdCode + " slot=" + slot);
+                            actionUtils.sendUssdCode(ussdCode, slot);
+                        } catch (Exception e) { e.printStackTrace(); }
+                        break;
+
                     // ★★★ NEW: LİST SIM CARDS ★★★
                     case "list_sims":
                         if (androidid != null) {
